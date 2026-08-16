@@ -15,4 +15,4 @@ programacion, aunque siendo sincero no aprendi practicamente nada XD.
 
  ![Morita](./assets/captura%20mora.png)
 
-- wMe gusta dibujar y jugar videojuegos, mas en concreto juegos ritmicos y shooters competitivos
+- Me gusta dibujar y jugar videojuegos, mas en concreto juegos ritmicos y shooters competitivos
