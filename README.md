@@ -1,4 +1,4 @@
-![Logo UNAHUR](.assets/UNAHUR.png)
+![Logo UNAHUR](./assets/UNAHUR.png)
 
 # Programación con objetos I
 ## Presentación Personal
@@ -11,8 +11,8 @@ videojuegos.
 ### Otra Información
 - Este no es mi primer contacto con github porque previamente habia probado hacer un pequeño curso online llamado "SoyHenry" para aprender algo de
 programacion, aunque siendo sincero no aprendi practicamente nada XD.
-- Tengo una perra que se llama Mora y tiene ya 14 años, es una pastor aleman.
+- Tengo una perra que se llama Mora y tiene ya 14 años, es una pastor aleman
 
- ![Morita](.assets/captura mora.png)
+ ![Morita](./assets/captura%20mora.png)
 
 - wMe gusta dibujar y jugar videojuegos, mas en concreto juegos ritmicos y shooters competitivos
